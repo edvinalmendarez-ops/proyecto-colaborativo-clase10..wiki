@@ -13,5 +13,5 @@ Este proyecto busca ayudar a los usuarios a organizar sus tareas y mejorar su pr
 ---
 
 ## 🔗 Navegación
-- [Especificaciones Técnicas](./Especificaciones-Técnicas)
+- [Especificaciones](./Especificaciones)
 - [Guía del Usuario](./Guía-del-Usuario)
